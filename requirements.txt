@@ -1,0 +1,10 @@
+# Fichero de requerimientos para el Proyecto Final de Detección de Objetos
+
+# Librería principal de YOLO para la detección de objetos
+ultralytics
+
+# Librería para el procesamiento de imágenes y video (cámara web, dibujar, etc.)
+opencv-python
+
+# Librería de cálculo numérico, dependencia de las anteriores
+numpy
